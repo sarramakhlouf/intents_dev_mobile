@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <TextView
+    android:id="@+id/texte"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="hello world"
+    android:textSize="20sp"
+    android:layout_alignParentTop="true"
+    android:layout_marginBottom="20dp"
+    android:gravity="center"/>
+
+    <EditText
+    android:id="@+id/taille"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="Taille du texte"
+    android:layout_below="@id/texte"
+    android:layout_marginBottom="16dp"/>
+
+    <RadioGroup
+    android:id="@+id/radioGroup"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_below="@id/taille"
+    android:orientation="horizontal"
+    android:layout_marginBottom="20dp">
+
+        <RadioButton
+            android:id="@+id/gras"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Gras"
+            android:layout_marginEnd="20dp"/>
+
+        <RadioButton
+            android:id="@+id/italique"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Italique"/>
+
+    </RadioGroup>
+
+    <Button
+    android:id="@+id/btnOk"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="OK"
+    android:onClick="modifier"
+    android:layout_below="@id/radioGroup"
+    android:layout_marginBottom="16dp"/>
+
+    <Button
+    android:id="@+id/btnBG"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="BACKGROUND"
+    android:onClick="modifierColor"
+    android:layout_below="@id/btnOk"/>
+
+</RelativeLayout>

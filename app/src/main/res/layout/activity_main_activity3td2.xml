@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center">
+
+    <RadioGroup
+        android:id="@+id/radioGroup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <RadioButton
+            android:id="@+id/rRouge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="rouge" />
+        <RadioButton
+            android:id="@+id/rVert"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="vert" />
+        <RadioButton
+            android:id="@+id/rBleu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="bleu" />
+        <RadioButton
+            android:id="@+id/rJaune"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Jaune" />
+
+    </RadioGroup>
+    <Button
+        android:id="@+id/btnChoisir"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Choisir"
+        android:layout_below="@id/btnOk"
+        android:onClick="choisir"/>
+
+</LinearLayout>
